@@ -1,8 +1,6 @@
 # Trackalytics — Finance Dashboard
 Trackalytics is the product name (like “Track” + “Analytics”): track cash flow, spending, and trends in one place.
 
-# Trackalytics — Finance Dashboard
-
 A **static, frontend-only** personal finance dashboard: summary metrics, trend and category charts, filterable transactions, **simulated role-based UI** (viewer vs admin), insights from mock data, **~18 months** of seeded INR transactions (non-linear trends on charts), and **local state** with optional persistence.
 
 ## How to run (terminal)
